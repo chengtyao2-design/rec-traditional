@@ -1,0 +1,28 @@
+# Data files
+data/
+models/
+*.parquet
+*.csv
+*.pickle
+*.pkl
+*.npz
+*.npy
+*.model
+*.syn1neg.npy
+*.wv.vectors.npy
+*.txt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
